@@ -1,4 +1,4 @@
-# KNMI_langetermijn_analysis
+# KNMI_longterm_predictions
 Checks the longterm weather forecast for the Netherlands and compares the results of T+1 days with forecasts up to T+13.
 For example; On the January 1st, a forecast was made up to the 14th, The forecast on the 13th (for the day after) was taken as a true value and all dates before, that forecast the 14th of January, are compared to it.
 
