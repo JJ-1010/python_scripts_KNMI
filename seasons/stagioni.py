@@ -5,10 +5,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
-folder=os.getcwd()
+#see https://many-other-things.blogspot.com/2026/11/a-quick-post-about-seasons.html
 
 #parse zips from knmi download
 #not robust method
+
+folder=os.getcwd()
 
 dfs=[]
 files=[]
